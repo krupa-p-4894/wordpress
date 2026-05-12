@@ -1,0 +1,56 @@
+-------------CREATE CONTACT FORM IN WORDPRESS FORM CONTACTFORM7(PLUGIN)---------------
+---
+
+--------FOR CAPTCHA USING PLUGIN - ReCaptcha v2 for Contact Form 7------------
+
+<div class="cf7-row">
+  <div class="cf7-col">[text* first-name placeholder "Enter First Name"]</div>
+
+  <div class="cf7-col">[text* last-name placeholder "Enter Last Name"]</div>
+</div>
+
+<div class="cf7-row">
+  <div class="cf7-col">[tel* phone placeholder "Enter Phone Number"]</div>
+
+  <div class="cf7-col">[email* email placeholder "Enter E-mail Address"]</div>
+</div>
+
+<div class="cf7-row">
+  <div class="cf7-col w-full">
+    <label>Interest</label>
+    [select interest "---Select---" "Listing Home for Sale" "Listing Income/Investment Property" "I want to know the value of my property" "N.O.D (Notice of Default)" "Trust/Estate Sale" "Deceased Property Owner"]
+  </div>
+</div>
+<div class="cf7-row">
+  <div class="cf7-col w-full">
+    <label>Estimated Property Value</label>
+    [text* estimated-property-value placeholder "USD 0.00"]
+  </div>
+</div>
+<div class="cf7-row">
+  <div class="cf7-col w-full">
+    <label>How fast do you want to sell a property?</label>
+    [select how-fast-do-you-want-to-sell-a-property "---Select---" "As soon as possible" "1-3 months" "4-12 months"]
+  </div>
+</div>
+<div class="cf7-row">
+  <div class="cf7-col w-full">
+    <label>Verification I'm not a Robot</label>
+    [recaptcha]
+  </div>
+</div>
+<div class="submit-btn">[submit "SUBMIT FORM"]</div>
+
+/* -------------------CONTACT FORM CSS START------------------- */ .cf7-row{ display:flex; margin-bottom:15px; justify-content:space-between; } .cf7-col{ width:calc(50% - 7px); } .cf7-col.w-full{ width:100%; margin-bottom:10px; } .wpcf7-form label{ font-family: "Montserrat", Sans-serif; font-size:
+14px; font-weight: 400; line-height: 1.1em; padding-bottom: 15px; color:#000; } .cf7-col p, .submit-btn p{margin-bottom:0px;} .cf7-row input{ width:100%; padding:7px 15px; border:1px solid #000; color:#808080; background:#fff; font-family: "Montserrat", Sans-serif; } .wpcf7-select{ width:100%;
+padding:7px 15px; border:1px solid #000; color:#808080; background:#fff; margin-bottom:0px; font-family: "Montserrat", Sans-serif; } .submit-btn { text-align: center; margin: 30px auto 0; position: relative; display: flex; align-items: center; justify-content: center; } .submit-btn
+span.wpcf7-spinner { position: absolute; /* right: 0; */ top: 11px; } .submit-btn input{ background:#4d4a51 !important; color:#fff; padding:4px 12px; border:none; font-size:16px; font-weight:600; letter-spacing:1px; cursor:pointer; box-shadow:0px 1px 1px #555; height: 44px; width: 180px;
+opacity:0.9; display:block; margin:0 auto; } .submit-btn input:hover{ opacity:1; } .wpcf7-form-control-wrap select:before { color: #808080; background-color: #f3f0e9; } .wpcf7-form-control-wrap select:after { content: '\e828'; font-family: 'fontello'; display: block; line-height: 1em; width: 1em;
+height: 1em; text-align: center; position: absolute; right: 1em; top: 50%; margin-top: -0.5em; z-index: 2; pointer-events: none; cursor: pointer; color:#000; } /* ----------------CONTACT FORM CSS END----------------- */ -------------FOR DYNAMIC MAIL SEND PROCESS --------------- TO Mail id FROM D.L.
+Murphy Inc.
+<wordpress@stagingweb11.com>
+  // JUST CHANGE WEBSITE NAME SUBJECT Real Estate Inquiry Form MESSAGE BODY First Name: <b>[first-name]</b> Last Name: <b>[last-name]</b> Phone: <b>[phone]</b> Email: <b>[email]</b> Interest: <b>[interest]</b> Estimated Property Value: <b>[estimated-property-value]</b> How fast do you want to sell a
+  property?: <b>[how-fast-do-you-want-to-sell-a-property]</b>
+
+  This is a notification that a contact form was submitted on your website regarding D.L. Murphy Inc. ---------------Js set regard some screen resolution------------------ if (window.innerWidth <= 768) { }
+</wordpress@stagingweb11.com>
